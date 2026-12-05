@@ -1,0 +1,4 @@
+1. 端端：[demolab/skills/gemini-frontend-design at main · google-gemini/demolab](https://github.com/google-gemini/demolab/tree/main/skills/gemini-frontend-design)
+2. 调研：[demolab/skills/deep-research at main · google-gemini/demolab](https://github.com/google-gemini/demolab/tree/main/skills/deep-research)
+3. 提问学习：[janestreet/agent_skills: Agent skills](https://github.com/janestreet/agent_skills)
+4. 画图：[AIGuide/skills/drawio-chart at main · Snailclimb/AIGuide](https://github.com/Snailclimb/AIGuide/tree/main/skills/drawio-chart)、[cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.](https://github.com/cathrynlavery/diagram-design)
